@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HumanFind</string>
+    <string name="search">Search</string>
+    <string name="settings">Settings</string>
+    <string name="results">Results</string>
+    <string name="new_search">New Search</string>
+    <string name="save_keys">Save API Keys</string>
+    <string name="api_keys_saved">API keys saved successfully</string>
+</resources>
